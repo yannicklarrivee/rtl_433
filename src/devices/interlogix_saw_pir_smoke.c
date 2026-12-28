@@ -238,7 +238,7 @@ static char const *const output_fields[] = {
 };
 
 r_device const interlogix_saw_pir_smoke = {
-        .name        = "Interlogix GE UTC Security Devices",
+        .name        = "Interlogix SAW PIR Motion and Smoke Devices",
         .modulation  = OOK_PULSE_PPM,
         .short_width = 122,
         .long_width  = 244,
